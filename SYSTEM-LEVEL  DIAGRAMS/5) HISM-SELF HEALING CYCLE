@@ -1,0 +1,31 @@
+Recovery subsystem loop
+
+           (Signal from Eagle Eye)
+                     │
+                     ▼
+            ┌────────────────┐
+            │  HISM Detect   │
+            └──────┬─────────┘
+                   │
+                   ▼
+            ┌────────────────┐
+            │ Diagnose Fault │
+            └──────┬─────────┘
+                   │
+                   ▼
+            ┌────────────────┐
+            │ Self-Repair    │
+            └──────┬─────────┘
+                   │
+                   ▼
+            ┌────────────────┐
+            │ Validate State │
+            └──────┬─────────┘
+                   │
+                   ▼
+            ┌────────────────┐
+            │ Report to TA   │
+            │ (Trinity AI)   │
+            └────────────────┘
+
+            ✅ Shows repair loop
