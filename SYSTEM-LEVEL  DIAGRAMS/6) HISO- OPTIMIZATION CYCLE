@@ -1,0 +1,32 @@
+Performance improvement loop
+
+ (Forecast from Eagle Eye)
+            │
+            ▼
+     ┌──────────────┐
+     │ Analyze Load │
+     └──────┬───────┘
+            │
+            ▼
+     ┌──────────────┐
+     │ Reallocate   │
+     │ Resources    │
+     └──────┬───────┘
+            │
+            ▼
+     ┌──────────────┐
+     │ Optimize     │
+     │  Hot-Paths   │
+     └──────┬───────┘
+            │
+            ▼
+     ┌──────────────┐
+     │ Validate     │
+     └──────┬───────┘
+            │
+            ▼
+     ┌──────────────┐
+     │ Report to TA │
+     └──────────────┘
+
+     ✅ Shows optimize → verify → report → repeat.
