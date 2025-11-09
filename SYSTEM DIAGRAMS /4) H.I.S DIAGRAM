@@ -1,0 +1,11 @@
+(HISM / HISO / HISS)
+
+Support subsystem diagram 
+
+┌───────────────────────────────┐
+│     HYBRID INTELLIGENT SYS    │
+│ ┌───────┐ ┌───────┐ ┌───────┐ │
+│ │ HISM  │ │ HISO  │ │ HISS  │ │
+│ └───────┘ └───────┘ └───────┘ │
+│     Maint   Optim   Secure   │
+└───────────────────────────────┘
