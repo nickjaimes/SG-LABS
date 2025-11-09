@@ -1,0 +1,32 @@
+Concept-level signal union module
+
+Multiple Inputs
+ (Domain Signals)
+     │     │     │
+     ▼     ▼     ▼
+┌────┬─────┬──────┐
+│  Normalize/Encode│
+└────┴─────┴──────┘
+        │
+        ▼
+┌────────────────────┐
+│   Fusion Core       │
+│  (Weighted + Prob)  │
+└────────────────────┘
+        │
+        ▼
+┌────────────────────┐
+│ Harmony Engine      │
+│ (Conflict Resolution)│
+└────────────────────┘
+        │
+        ▼
+┌────────────────────┐
+│ Unified Intelligence│
+└────────────────────┘
+        │
+        ▼
+   TRINITY AI / QGNSF
+
+   ✅ Shows AFA’s pipeline.
+
