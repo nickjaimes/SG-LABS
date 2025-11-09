@@ -1,0 +1,34 @@
+How SG integrates into an OS
+
+┌───────────────────────────────────────┐
+│             SG OS Stack               │
+└───────────────────────────────────────┘
+                ▲
+                │
+┌───────────────────────────────────────┐
+│              USERSPACE                │
+│  Apps • APIs • CLI • Services         │
+└───────────────────────────────────────┘
+                ▲
+                │
+┌───────────────────────────────────────┐
+│           SG INTELLIGENCE LAYER       │
+│                                       │
+│  TRINITY AI   •   Eagle Eye           │
+│  HISM/HISO/HISS • AFA/BoA/Quantum     │
+│      QGNSF (Memory & Learning)        │
+└───────────────────────────────────────┘
+                ▲
+                │
+┌───────────────────────────────────────┐
+│              KERNEL                   │
+│    Schedulers • Syscalls • Drivers    │
+└───────────────────────────────────────┘
+                ▲
+                │
+┌───────────────────────────────────────┐
+│              HARDWARE                 │
+│  CPU • GPU • RAM • Storage • Network  │
+└───────────────────────────────────────┘
+
+✅ Shows SG components woven into the OS.
