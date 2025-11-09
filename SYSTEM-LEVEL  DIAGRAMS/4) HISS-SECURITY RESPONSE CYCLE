@@ -1,0 +1,30 @@
+Defensive intelligence path
+
+┌───────────────┐
+│   Eagle Eye   │   ← Detect anomalies
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│   HISS        │
+│ Threat Class  │
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ Response Engine│
+│ Block/Quarantine│
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ HISM (Repair) │
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ TRINITY AI    │
+│ Optimize/Secure│
+└───────────────┘
+
+✅ Shows detect → classify → respond → repair → reinforce.
