@@ -1,0 +1,33 @@
+How signals move through the SG ecosystem
+
+ SENSOR / INPUT
+       │
+       ▼
+┌───────────────┐
+│   EAGLE EYE    │  ← (Monitors, Detects, Predicts)
+└───────────────┘
+       │
+       ▼
+┌────────────────────┐
+│     TRINITY AI      │
+│ Opt • Maint • Sec   │
+└────────────────────┘
+       │
+       ▼
+┌────────────────────┐
+│       HIS Layer     │
+│ HISM • HISO • HISS  │
+└────────────────────┘
+       │
+       ▼
+┌────────────────────┐
+│   AFA / BoA / Q     │
+└────────────────────┘
+       │
+       ▼
+┌────────────────────┐
+│       QGNSF         │
+└────────────────────┘
+       │
+       ▼
+  OUTPUT ACTION
