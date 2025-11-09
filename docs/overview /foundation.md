@@ -1,4 +1,10 @@
+SG-LABS/
+└── docs/
+    └── overview/
+        └── foundation.md
+        
 # FOUNDATION
+
 ### System Intelligence (SI) & 5 Elemental Framework (5EF)
 
 ---
